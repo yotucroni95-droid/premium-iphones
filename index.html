@@ -7,7 +7,7 @@
 <meta name="description" content="Premium iPhones: iPhones novos e seminovos. Originalidade, qualidade e garantia. Compramos e aceitamos seu iPhone na troca.">
 <link rel="icon" href="img/logo.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
 /* VOICE: a loja da Apple, falada pela Premium iPhones: limpa, direta, confiante.
    IDEA: vitrine e configurador no padrão da Apple Store, com a marca preta, prata e azul em volta.
@@ -18,8 +18,8 @@
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:64px}
 body{margin:0;background:#fff;color:var(--ink);font:17px/1.47 Inter,-apple-system,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
-h1,h2,h3{margin:0;line-height:1.08;text-wrap:balance;letter-spacing:-.015em}
-h2{font-size:clamp(30px,4.4vw,48px);font-weight:700}
+h1,h2,h3{margin:0;line-height:1.06;text-wrap:balance;letter-spacing:-.025em;font-family:Sora,Inter,sans-serif}
+h2{font-size:clamp(32px,4.8vw,54px);font-weight:800}
 h2 span{color:var(--mute)}
 a{color:inherit}
 img{display:block;max-width:100%}
@@ -38,17 +38,20 @@ img{display:block;max-width:100%}
 /* header */
 header{position:sticky;top:0;z-index:30;background:rgba(0,0,0,.82);backdrop-filter:saturate(180%) blur(18px);color:#f5f5f7}
 .nav{display:flex;align-items:center;gap:22px;height:56px}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;font-size:16px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font:700 17px Sora,Inter,sans-serif;letter-spacing:-.01em}
 .lg{border-radius:50%;clip-path:circle(47%);background:#000}
 .brand .lg{width:36px;height:36px}
 .nav nav{display:flex;gap:22px;margin-left:auto}
 .nav nav a{text-decoration:none;font-size:14px;color:#d2d2d7}.nav nav a:hover{color:#fff}
-.nav .btn{min-height:34px;padding:0 16px;font-size:14px}
-@media(max-width:820px){.nav nav{display:none}.nav .btn{margin-left:auto}}
+.nav{gap:28px;height:60px}
+.nav .talk{margin-left:8px;display:inline-flex;align-items:center;gap:6px;min-height:34px;padding:0 14px;border-radius:999px;border:1px solid rgba(255,255,255,.22);background:transparent;color:#d2d2d7;font:500 14px Inter;cursor:pointer;white-space:nowrap}
+.nav .talk:hover{color:#fff;border-color:rgba(255,255,255,.5)}
+.nav .talk svg{width:15px;height:15px}
+@media(max-width:820px){.nav nav{display:none}.nav .talk{margin-left:auto}}
 /* hero */
 .hero{background:radial-gradient(55% 80% at 72% 45%,rgba(47,134,255,.35),transparent 70%),var(--dark);color:#f5f5f7;overflow:hidden}
-.hgrid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:clamp(48px,7vw,96px) 0}
-.hero h1{font-size:clamp(40px,6.2vw,72px);font-weight:700}
+.hgrid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding-block:clamp(48px,7vw,96px)}
+.hero h1{font-size:clamp(42px,6.6vw,80px);font-weight:800;letter-spacing:-.035em}
 .hero h1 em{font-style:normal;background:linear-gradient(120deg,#fff,#a9b3c4 45%,#fff 60%,#7bb3ff);-webkit-background-clip:text;background-clip:text;color:transparent}
 .hero .lead{color:#a1a1a6}
 .facts{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 30px;padding:0;list-style:none}
@@ -76,7 +79,7 @@ header{position:sticky;top:0;z-index:30;background:rgba(0,0,0,.82);backdrop-filt
 .pc .im{background:var(--gray);border-radius:18px;aspect-ratio:1;overflow:hidden;margin-bottom:8px}
 .pc .im img{width:100%;height:100%;object-fit:contain;transition:opacity .25s}
 .new{font-size:13px;font-weight:600;color:#bf4800;min-height:18px}
-.pc h3{font-size:24px;font-weight:700}
+.pc h3{font-size:26px;font-weight:700}
 .pc p{margin:0;color:var(--mute);font-size:15px}
 .dots{display:flex;gap:8px;flex-wrap:wrap;margin:4px 0}
 .dots button{width:24px;height:24px;border-radius:50%;border:1px solid rgba(0,0,0,.15);cursor:pointer;padding:0;box-shadow:inset 0 2px 3px rgba(0,0,0,.12)}
@@ -157,7 +160,7 @@ footer .brand{color:#f5f5f7}
 <header><div class="wrap nav">
   <a class="brand" href="#topo"><img class="lg" src="img/logo.jpg" alt="Logo Premium iPhones" width="36" height="36">Premium iPhones</a>
   <nav><a href="#modelos">Modelos</a><a href="#monte">Monte o seu</a><a href="#seminovos">Seminovos</a><a href="#troca">Troca</a><a href="#contato">Contato</a></nav>
-  <button class="btn wa" data-ask="Olá, Premium iPhones! Vim pelo site."><svg viewBox="0 0 24 24"><use href="#wa"/></svg>WhatsApp</button>
+  <button class="talk" data-ask="Olá, Premium iPhones! Vim pelo site."><svg viewBox="0 0 24 24"><use href="#wa"/></svg>Fale conosco</button>
 </div></header>
 
 <main id="topo">
@@ -292,11 +295,11 @@ const SEMI=[['iPhone 16',['16 Pro Max','16 Pro','16 Plus','16','16e']],['iPhone 
 
 /* modal */
 const $=id=>document.getElementById(id),mod=$('modal');
-function ask(t){$('mMsg').textContent=t;$('m0').href=wa(0,t);$('m1').href=wa(1,t);mod.classList.add('on');$('m0').focus()}
+function ask(t,p){$('mT').textContent=p||'Escolha um número';$('mMsg').textContent=t;$('m0').href=wa(0,t);$('m1').href=wa(1,t);mod.classList.add('on');$('m0').focus()}
 const close=()=>mod.classList.remove('on');
 $('mX').onclick=close;mod.addEventListener('click',e=>{if(e.target===mod||e.target.closest('#m0,#m1'))close()});
 document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
-document.addEventListener('click',e=>{const b=e.target.closest('[data-ask]');if(b){e.preventDefault();ask(b.dataset.ask)}});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-ask]');if(b){e.preventDefault();ask(b.dataset.ask,b.dataset.p)}});
 document.querySelectorAll('a[data-wa]').forEach(a=>a.href=wa(+a.dataset.wa,a.dataset.text));
 
 /* shelf */
@@ -310,7 +313,7 @@ shelf.addEventListener('mouseover',e=>{const b=e.target.closest('[data-c]');if(b
 shelf.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const card=b.closest('.pc'),i=+card.dataset.i,m=M[i];
  if(b.dataset.c)setDot(b);
  else if(b.hasAttribute('data-pick')){const j=+(card.querySelector('[data-c][aria-pressed=true]')?.dataset.c||0);setModel(i,j);$('monte').scrollIntoView()}
- else if(b.hasAttribute('data-q'))ask(`Olá! Quero saber a disponibilidade do ${m.n}.`)});
+ else if(b.hasAttribute('data-q')){const c=m.c[+(card.querySelector('[data-c][aria-pressed=true]')?.dataset.c||0)];ask(`Olá, Premium iPhones! Vi no site e tenho interesse no ${m.n} na cor ${c[1]}. Quais capacidades vocês têm disponíveis (${m.gb.join(', ')})?`,`${m.n} · ${c[1]}`)}});
 function setDot(b){const card=b.closest('.pc'),m=M[+card.dataset.i],c=m.c[+b.dataset.c],im=card.querySelector('.im img');
  card.querySelectorAll('[data-c]').forEach(x=>x.setAttribute('aria-pressed',x===b));if(!im.src.endsWith(img(m,c))){im.src=img(m,c);im.alt=`${m.n} ${c[1]}`}}
 const step=d=>shelf.scrollBy({left:d*(shelf.querySelector('.pc').offsetWidth+20),behavior:'smooth'});
@@ -328,7 +331,7 @@ function draw(){const m=M[S.m],c=m.c[S.c],g=m.gb[S.g],im=$('cImg');
  $('cGb').innerHTML=m.gb.map((x,j)=>`<button class="choice" aria-pressed="${j===S.g}" data-g="${j}">${x}</button>`).join('');
  if(!im.src.endsWith(img(m,c))){im.style.opacity=0;im.onload=()=>im.style.opacity=1;im.src=img(m,c)}im.alt=`${m.n} ${c[1]}`;
  $('cCap').textContent=`${m.n} · ${c[1]}`;
- const sum=`${m.n} ${g} ${c[1]}`,t=`Olá! Tenho interesse no ${m.n}, ${g}, cor ${c[1]}. Tem disponível?`;
+ const sum=`${m.n} ${g} ${c[1]}`,t=`Olá, Premium iPhones! Vi no site e quero este:\n📱 ${m.n}\n🎨 Cor: ${c[1]}\n💾 Armazenamento: ${g}\nTem disponível?`;
  $('cSum').textContent=sum;$('cW0').href=wa(0,t);$('cW1').href=wa(1,t)}
 $('cModel').addEventListener('click',e=>{const b=e.target.closest('[data-m]');if(b)setModel(+b.dataset.m)});
 $('cCol').addEventListener('click',e=>{const b=e.target.closest('[data-cc]');if(b){S.c=+b.dataset.cc;draw()}});
@@ -336,11 +339,11 @@ $('cGb').addEventListener('click',e=>{const b=e.target.closest('[data-g]');if(b)
 draw();
 
 /* seminovos + troca */
-$('semi').innerHTML=SEMI.map(([g,l])=>`<div class="gen">${g}</div><div class="chips">${l.map(n=>`<button class="chip" data-ask="Olá! Vocês têm iPhone ${n} seminovo disponível? Qual o estado e a saúde da bateria?">iPhone ${n}</button>`).join('')}</div>`).join('')+'<p class="note">Disponibilidade variável. Não trabalhamos com modelos anteriores ao iPhone 12.</p>';
+$('semi').innerHTML=SEMI.map(([g,l])=>`<div class="gen">${g}</div><div class="chips">${l.map(n=>`<button class="chip" data-p="iPhone ${n} seminovo" data-ask="Olá, Premium iPhones! Vi no site e tenho interesse no iPhone ${n} seminovo. Tem disponível? Qual a capacidade, o estado e a saúde da bateria?">iPhone ${n}</button>`).join('')}</div>`).join('')+'<p class="note">Disponibilidade variável. Não trabalhamos com modelos anteriores ao iPhone 12.</p>';
 $('tModel').innerHTML=[...M.map(m=>m.n),...SEMI.flatMap(s=>s[1].map(n=>'iPhone '+n))].map(n=>`<option>${n}</option>`).join('');
 $('tWant').innerHTML+=M.map(m=>`<option>${m.n}</option>`).join('');
 $('tf').addEventListener('submit',e=>{e.preventDefault();const v=id=>$(id).value,b=v('tBat');
- ask(`Olá! Quero avaliar meu iPhone.\nModelo: ${v('tModel')} ${v('tGb')}\nBateria: ${b?b+'%':'não sei'}\nEstado: ${v('tState')}\nInteresse: ${v('tWant')}`)});
+ ask(`Olá, Premium iPhones! Quero avaliar meu iPhone na troca:\n📱 Modelo: ${v('tModel')} ${v('tGb')}\n🔋 Bateria: ${b?b+'%':'não sei'}\n✨ Estado: ${v('tState')}\n🎯 Interesse: ${v('tWant')}`,'Avaliação do seu iPhone')});
 
 const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.1});
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
